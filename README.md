@@ -7,6 +7,31 @@
 [![Build Status](https://api.travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit.svg?branch=master)](https://travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit)
 
 # Best-websites-a-programmer-should-visit
+
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [sdmg15/Best-websites-a-programmer-should-visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit), a list of websites useful to programmers. The list is maintained by Sonkeng Maldini (439 of 828 commits, and the copyright holder named in `LICENSE`) with many contributors; the fork stops at the upstream commit of 2019-12-08 and adds nothing of its own apart from this section.
+
+The list has about 565 entries in 35 sections. Each entry is a link followed by a short description. The sections cover:
+
+- **Getting help and keeping up to date**: When you get stuck, News, Magazines, Good Articles, Blogs of Developers, Podcasts, YouTube Channels, Documentaries.
+- **Learning**: Coding practice for beginners, MOOCs, Tutorials, Video Tutorials, Computer Books, Learn AI, CryptoCurrency, Bash and Shell scripting, Building a Simple Compiler/Interpreter, sites about a specific programming language (C++ for the author), What should a programmer know.
+- **Practice**: project ideas, Competitive programming, Open Source Websites, Watch others code.
+- **Working tools**: General Tools, Online Compiler and Sharing Code snippets, Coding Style, General Coding advice, Everything in one place.
+- **Career**: Interview Preparation (56 entries, the largest section), Internships, Jobs.
+- **Other**: seminars, research writing and talks, improving your English, and things to do when bored of computer science.
+
+Besides `README.md` the repository contains:
+
+- `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and `LICENSE` (MIT).
+- `.travis.yml` and `package.json`: the upstream continuous integration, which checks the format of the list with `awesome-lint` and its links with `awesome_bot`.
+- `white_listed_sites.txt`: 30 addresses that the link check skips.
+- `_config.yml`: configuration for publishing the list as a GitHub Pages site.
+
+---
+
 Some useful websites for programmers.
 
 When learning CS, there are some useful sites you must know to get always informed in order to do your technologies even better and learn new things. Here is a non exhaustive list of some sites you should visit. This list will get updated as soon as I can get another link, but you can also contribute by adding those you know :wink:
