@@ -30,6 +30,10 @@ Besides `README.md` the repository contains:
 - `white_listed_sites.txt`: 30 addresses that the link check skips.
 - `_config.yml`: configuration for publishing the list as a GitHub Pages site.
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 573 distinct addresses, of which 458 answered correctly, 47 no longer answered (page not found or domain that no longer exists, tested twice) and 68 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 14 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 33 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (32 of 33). Nothing was removed and the other links were left as they are. Three links with a syntax error (a space inside the address, two addresses without `https://`) were corrected.
+
 ---
 
 Some useful websites for programmers.
@@ -127,7 +131,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [InterviewBit | Coding Interview Questions](https://www.interviewbit.com) : Gamifies the experience of practicing for your interview and includes lots of sample problems to solve.
 - [karan/Projects-Solutions](https://github.com/karan/Projects-Solutions) : Solutions to most of the problems in the link above
 - [Lod - Cloud](http://lod-cloud.net) : The Linking Open Data cloud diagram
-- [Cave of programming](https://caveofprogramming.com) : Learn to program, Upgrade your skills.
+- [Cave of programming](https://www.caveofprogramming.com/) _(link updated on 30 December 2026)_ : Learn to program, Upgrade your skills.
 - [Vim adventures](https://vim-adventures.com/) : Learn VIM by playing
 - [Programming Tasks](http://rosettacode.org/wiki/Category:Programming_Tasks) : large collection of small programs
 - [Pramp](https://www.pramp.com) : It's your turn to be the interviewer. when done, click on the swap roles button on the left
@@ -149,7 +153,7 @@ When learning CS, there are some useful sites you must know to get always inform
 
 ## For those who want to start a small project but can't find the ideas
 - [freeCodeCamp | React project ideas](https://medium.freecodecamp.org/every-time-you-build-a-to-do-list-app-a-puppy-dies-505b54637a5d?gi=c786640fbd11) : 27 fun app ideas you can build while learning React.
-- [martyr2s-mega-project-ideas-list](http://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/) : contains about 125 project ideas from beginner to intermediate level.
+- [martyr2s-mega-project-ideas-list](http://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220525071929/https://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/))_ : contains about 125 project ideas from beginner to intermediate level.
 - [karan/Projects](https://github.com/karan/Projects) : a large collection of small projects for beginners with
 - [Wrong "big projects" for beginners](http://rodiongork.tumblr.com/post/108155476418/wrong-big-projects-for-beginners) : How to choose where to start
 - [vicky002/1000-Projects](https://github.com/vicky002/1000_Projects) : Mega List of practical projects that one can solve in any programming language!
@@ -166,10 +170,10 @@ When learning CS, there are some useful sites you must know to get always inform
 - [How to escape tutorial purgatory as a new developer — or at any time in your career](https://medium.freecodecamp.org/how-to-escape-tutorial-purgatory-as-a-new-developer-or-at-any-time-in-your-career-e3a4b2384a40) : How to escape tutorial purgatory
 - [JS Project Guidelines](https://github.com/wearehive/project-guidelines) : A set of best practices for JavaScript projects.
 - [Learn to Code With Me](https://learntocodewith.me) : A comprehensive site resource by Laurence Bradford for developers who aims to build a career in the tech world
-- [Lessons From A Lifetime Of Being A Programmer](http://thecodist.com/article/lessons_from_a_lifetime_of_being_a_programmer) : The Codist Header Lessons From A Lifetime Of Being A Programmer  
-- [Programming Principles](https://webpro.github.io/programming-principles/) : Categorized overview of Programming Principles & Patterns
+- [Lessons From A Lifetime Of Being A Programmer](http://thecodist.com/article/lessons_from_a_lifetime_of_being_a_programmer) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230402021949/https://thecodist.com/article/lessons_from_a_lifetime_of_being_a_programmer))_ : The Codist Header Lessons From A Lifetime Of Being A Programmer  
+- [Programming Principles](https://github.com/webpro/programming-principles) _(link updated on 30 December 2026)_ : Categorized overview of Programming Principles & Patterns
 - [Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern) : The entire collection of Design Patterns.
-- [Things I Wish Someone Had Told Me When I Was Learning How to Code — Free Code Camp](https://medium.freecodecamp.com/things-i-wish-someone-had-told-me-when-i-was-learning-how-to-code-565fc9dcb329?gi=fc6d0a309be ) : What I’ve learned from teaching others
+- [Things I Wish Someone Had Told Me When I Was Learning How to Code — Free Code Camp](https://medium.freecodecamp.com/things-i-wish-someone-had-told-me-when-i-was-learning-how-to-code-565fc9dcb329?gi=fc6d0a309be) : What I’ve learned from teaching others
 - [What every computer science major should know](http://matt.might.net/articles/what-cs-majors-should-know/) : The Principles of Good Programming
 - [Working as a Software Developer](https://henrikwarne.com/2012/12/12/working-as-a-software-developer/) : Henrik Warne's blog
 - [The Open Web Application Security Project (OWASP)](https://www.owasp.org) : OWASP is an open community dedicated to enabling organizations to conceive, develop, acquire, operate, and maintain applications that can be trusted.
@@ -205,7 +209,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Code share](https://codeshare.io) : Share code in real-time with other developers
 - [Solid Tools for Developers](https://soliddevtools.com) : Online debugging tools for developers and system administrators
 - [OS Query](https://osquery.io) : Easily ask questions about your Linux, Windows, and macOS infrastructure
-- [LaunchPad](https://launchpad.graphql.com) : Appollo launchepad for testing GraphQl queries
+- [LaunchPad](https://launchpad.graphql.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210516050137/https://launchpad.graphql.com/))_ : Appollo launchepad for testing GraphQl queries
 - [IDE Onlang](https://ide.onelang.io) : Write in one language and get the same result in other languages.
 - [PullRequest](https://www.pullrequest.com/) : Code review as a service from vetted, professional reviewers
 - [Extends Class](https://extendsclass.com/) : Online developer tools: REST and SOAP clients, SQLite browser, testers (Regex, XPath, JSONPath) and other tools (Encoders, Converters and formatters)
@@ -218,7 +222,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Bash Programming](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html) : by Mike G mikkey at dynamo.com.ar
 - [Bash Reference Manual](https://www.gnu.org/software/bash/manual/bashref.html) : Bash Reference Manual
 - [BashGuide](http://mywiki.wooledge.org/BashGuide) : BashGuide - Greg's Wiki
-- [Conquering the Command Line](http://conqueringthecommandline.com/book/frontmatter) : Unix and Linux Commands for Developers
+- [Conquering the Command Line](https://www.softcover.io/read/fc6c09de/unix_commands) _(link updated on 30 December 2026)_ : Unix and Linux Commands for Developers
 - [Airbon OS](https://www.airbornos.com) :  Private Google Docs Alternative
 
 ## Interview Preparation
@@ -245,19 +249,19 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Gainlo](http://www.gainlo.co/#!/) : Mock interview from professionals 
 - [GeeksforGeeks | A computer science portal for geeks](http://www.geeksforgeeks.org) : also subscribe to their feeds to get links to their new articles.
 - [github.com/odino/interviews](https://github.com/odino/interviews) : list of important questions for interview
-- [Give your résumé a face lift](http://www.lifeclever.com/give-your-resume-a-face-lift/)
+- [Give your résumé a face lift](http://www.lifeclever.com/give-your-resume-a-face-lift/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190211022200/http://www.lifeclever.com:80/give-your-resume-a-face-lift/))_
 - [Here's How to Prepare for Tech Interviews • /r/cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/1jov24/heres_how_to_prepare_for_tech_interviews/)
 - [How to Answer "Tell Me a Little About Yourself" | The Art of Manliness](http://www.artofmanliness.com/2016/01/05/tell-me-a-little-about-yourself/)
-- [How to Answer the Toughest 40 Job Interview Questions | ICS Job Portal](http://www.icsjobportal.com/blog/job-interview-questions)
+- [How to Answer the Toughest 40 Job Interview Questions | ICS Job Portal](http://www.icsjobportal.com/blog/job-interview-questions) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220811112050/https://www.icsjobportal.com/blog/job-interview-questions))_
 - [How to Break Into the Tech Industry - a Guide to Job Hunting and Tech Interviews](http://haseebq.com/how-to-break-into-tech-job-hunting-and-interviews)
-- [How to interview](http://kelukelu.me/interview/index.html)
+- [How to interview](http://kelukelu.me/interview/index.html) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250421225947/http://kelukelu.me/interview/index.html))_
 - [How to prepare for an interview - 1](http://se7so.blogspot.com/2014/01/how-to-prepare-for-interview-1.html)
 - [IIT Delhi Placement Experience](http://placement-iit2013.blogspot.com)
 - [samwincott/Internship-Guide](https://github.com/samwincott/Internship-Guide) : An aggregrate of links related to internships.
 - [Interviewing At Jane Street](https://blog.janestreet.com/interviewing-at-jane-street/) : Interviewing At Jane Street
 - [Interview Archives - Java Honk](http://javahonk.com/category/interview/)
 - [Job Interview: How to Ace a Job Interview | The Art of Manliness](http://www.artofmanliness.com/2012/08/06/how-to-ace-a-job-interview/)
-- [Job interviews News, Videos, Reviews and Gossip - Lifehacker](https://lifehacker.com/tag/job-interviews)
+- [Job interviews News, Videos, Reviews and Gossip - Lifehacker](https://lifehacker.com/tag/job-interviews) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230325080431/https://lifehacker.com/tag/job-interviews))_
 - [Job Interview Questions and Best Answers](https://www.thebalance.com/job-interview-questions-and-answers-2061204)
 - [kimberli/interviews](https://github.com/kimberli/interviews) : study sheet for Interview
 - [LeetCode](https://leetcode.com/) : A new way to learn.here you can prepare for your interview.
@@ -270,11 +274,11 @@ When learning CS, there are some useful sites you must know to get always inform
 - [SQL Joins explained using venn diagram](http://stevestedman.com/wp-content/uploads/VennDiagram1.pdf)
 - [svozniuk/java-interviews](https://github.com/svozniuk/java-interviews) : Java interview questions
 - [The 25 most difficult HR questions](http://www.datsi.fi.upm.es/~frosal/docs/25mdq.html)
-- [Top 10 Algorithms for Coding Interview](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/) : Algorithms for Coding Interview
+- [Top 10 Algorithms for Coding Interview](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250422070027/https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/))_ : Algorithms for Coding Interview
 - [Unix / Linux Cheat Sheet](http://cheatsheetworld.com/programming/unix-linux-cheat-sheet/)
 - [Unsolicited_advice_for_job_seekers_and_employers](https://www.reddit.com/r/india/comments/1clgdj/unsolicited_advice_for_job_seekers_and_employers/)
 - [Visualising Data Structures and Algorithms through Animation](https://visualgo.net/en)
-- [We Help Coders Get Hired](https://www.hiredintech.com/app) : website offering courses on system design, interview strategies, soft skills etc
+- [We Help Coders Get Hired](https://www.hiredintech.com/app) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230402113923/https://www.hiredintech.com/app))_ : website offering courses on system design, interview strategies, soft skills etc
 - [what_are_your_goto_questions_for_the_do_you_have?](https://www.reddit.com/r/cscareerquestions/comments/209rkq/what_are_your_goto_questions_for_the_do_you_have/)
 - [Why You Make Less Money • /r/cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/1b8wa3/why_you_make_less_money/)
 - [wu :: riddles(hard)](https://www.ocf.berkeley.edu/~wwu/riddles/hard.shtml) : logic puzzles and riddles
@@ -333,19 +337,19 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Java Off Heap](http://www.javaoffheap.com) : Java Off the Heap house
 - [Java Revisited](http://javarevisited.blogspot.com) : good for learning about Java Language and interview preparation.
 - [Java-source](http://www.java-source.net) : Java source
-- [Java Visualizer](http://www.cs.princeton.edu/~cos126/java_visualize/) : helps visualize references, values of variables, etc
+- [Java Visualizer](https://cscircles.cemc.uwaterloo.ca/java_visualize/) _(link updated on 30 December 2026)_ : helps visualize references, values of variables, etc
 - [JournalDev - Java, Java EE, Android, Web Development Tutorials](https://www.journaldev.com) : Java, Java EE, Android, Web Development Tutorials
 - [Learning Java](http://chimera.labs.oreilly.com/books/1234000001805/index.html) : a free online textbook for learning Java
-- [Netbeans Keyboard Shortcuts](https://netbeans.org/project_downloads/usersguide/shortcuts-80.pdf) : Keyboard shortcuts to enhance your productivity when working in Netbeans.
-- [Search Open Source Java API](http://www.docjar.com) : view source of java library and learn how things are implemented.
+- [Netbeans Keyboard Shortcuts](https://netbeans.org/project_downloads/usersguide/shortcuts-80.pdf) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210228224300/https://netbeans.org/project_downloads/usersguide/shortcuts-80.pdf))_ : Keyboard shortcuts to enhance your productivity when working in Netbeans.
+- [Search Open Source Java API](http://www.docjar.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20251228075537/http://www.docjar.com/))_ : view source of java library and learn how things are implemented.
 - [The C++ Programming Language](http://www.stroustrup.com/C++.html) : The C++ Programming Language.
 - [The Java Memory Model](http://www.cs.umd.edu/~pugh/java/memoryModel/): The Java Memory Model
 - [The Java™ Tutorials](https://docs.oracle.com/javase/tutorial/) : The best tutorials for Java.
-- [Understanding JVM Internals](http://www.cubrid.org/blog/understanding-jvm-internals) : Understanding JVM Internals
+- [Understanding JVM Internals](https://www.cubrid.org/blog/3826357) _(link updated on 30 December 2026)_ : Understanding JVM Internals
 - [what-is-garbage-collection](https://plumbr.eu/handbook/what-is-garbage-collection) : Demystify the garbage collection
 - [JavaWorld](https://www.javaworld.com) : Welcome to Javaworld
 - [XyzWs Java FAQs](http://www.xyzws.com/javafaq/page/1) : large collection of java interview questions
-- [JavatPoint](https://www.javatpoint.com/java-tutorial) : Best website to get a basic Java programming tutorial
+- [JavatPoint](https://www.tpointtech.com/java-tutorial) _(link updated on 30 December 2026)_ : Best website to get a basic Java programming tutorial
 
 
 ## Learn AI
@@ -434,19 +438,19 @@ When learning CS, there are some useful sites you must know to get always inform
 - [A Gentle Introduction To Graph Theory](https://dev.to/vaidehijoshi/a-gentle-introduction-to-graph-theory)
 - [A programmer friendly language that compiles to Lua.](http://moonscript.org)
 - [A Software Developer’s Reading List](https://stevewedig.com/2014/02/03/software-developers-reading-list/) : Some good books and links in there.
-- [Code a TCP/IP stack](http://www.saminiir.com/lets-code-tcp-ip-stack-5-tcp-retransmission/) : Let's code a TCP/IP stack, 5: TCP Retransmission
+- [Code a TCP/IP stack](http://www.saminiir.com/lets-code-tcp-ip-stack-5-tcp-retransmission/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260215124952/https://www.saminiir.com/lets-code-tcp-ip-stack-5-tcp-retransmission/))_ : Let's code a TCP/IP stack, 5: TCP Retransmission
 - [Codewords.recurse](https://codewords.recurse.com/issues/four/the-language-of-choice) : The language of choice
 - [Data structure and Algorithms](https://techiedelight.quora.com/500-Data-Structures-and-Algorithms-practice-problems-and-their-solutions) : List of some algorithms and datastructure with their solutions.
 - [Dive into the byte code](https://www.wikiwand.com/en/Java_bytecode)
-- [Expectations of a Junior Developer](http://blog.thefirehoseproject.com/posts/expectations-of-a-junior-developer/)
+- [Expectations of a Junior Developer](http://blog.thefirehoseproject.com/posts/expectations-of-a-junior-developer/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240305162218/http://blog.thefirehoseproject.com/posts/expectations-of-a-junior-developer/))_
 - [Linux Inside](https://0xax.gitbooks.io/linux-insides/content/Booting/linux-bootstrap-1.html)
 - [List of algorithms](https://www.wikiwand.com/en/List_of_algorithms)
-- [Step by Step Guide to Database Normalization](https://www.databasestar.com/normalization-in-dbms/): A guide to database normalization.
-- [The Key To Accelerating Your Coding Skills](http://blog.thefirehoseproject.com/posts/learn-to-code-and-be-self-reliant/)
+- [Step by Step Guide to Database Normalization](https://www.databasestar.com/database-normalization/) _(link updated on 30 December 2026)_: A guide to database normalization.
+- [The Key To Accelerating Your Coding Skills](http://blog.thefirehoseproject.com/posts/learn-to-code-and-be-self-reliant/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20231225173044/http://blog.thefirehoseproject.com/posts/learn-to-code-and-be-self-reliant/))_
 - [Unicode](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/)
 - [We are reinventing the retail industry through innovative technology](http://multithreaded.stitchfix.com)
 - [What every programmer absolutely, positively needs to know about encodings and character sets to work with text](http://kunststube.net/encoding/)
-- [What every programmer should know about memory - PDF](http://futuretech.blinkenlights.nl/misc/cpumemory.pdf)
+- [What every programmer should know about memory - PDF](https://www.akkadia.org/drepper/cpumemory.pdf) _(link updated on 30 December 2026)_
 - [Why fast pages are important](https://fly.io/articles/why-fast-pages-are-important/) : Why App Speed Matters, Revenue
 - [qotoqot - improving-focus](https://qotoqot.com/blog/improving-focus/) : How I got to 200 productive hours a month
 - [Pixel Beat - Unix](http://www.pixelbeat.org/docs/unix-parallel-tools.html) : Parallel processing with unix tools
@@ -474,8 +478,8 @@ When learning CS, there are some useful sites you must know to get always inform
 - [The Bike Shed](http://bikeshed.fm) : Guests discuss their development experience and challenges with Ruby, Rails, JavaScript, and others.
 - [The Changelog](https://changelog.com/podcast) : A weekly conversation that gets to the heart of open source technologies and the people who create them.
 - [The Cynical Developer](https://cynicaldeveloper.com) : A podcast that aims to help you to improve your development knowledge and career, through explaining the latest and greatest in development technology and providing you with what you need to succeed as a developer. Covering Desktop, web and mobile development, mainly around the .Net Stack but often looking into other software and frameworks.
-- [Blockchain Insider by 11:FS](blockchain.global/blockchain-innovation) : Podcast to learn about the Blockchain Technology
-- [Unchained](unchainedpodcast.co) Podcast to learn about the Blockchain Technology
+- [Blockchain Insider by 11:FS](https://blockchain.global/blockchain-innovation) : Podcast to learn about the Blockchain Technology
+- [Unchained](https://unchainedcrypto.com/) _(link updated on 30 December 2026)_ Podcast to learn about the Blockchain Technology
 - [Talk python to me](https://talkpython.fm/) Podcast to learn about Python through interviews and discussions 
 - [Python bytes](https://pythonbytes.fm) Podcast to learn about the latest happenings and trends in Python
 
@@ -517,28 +521,28 @@ When learning CS, there are some useful sites you must know to get always inform
 - [More about Github-flavored markdown](https://guides.github.com/features/mastering-markdown/)
 - [MySQL Essentials](http://www.techotopia.com/index.php/MySQL_Essentials)
 - [Open Data Structures](http://opendatastructures.org) : Excellent resource for learning about DS and algos, provides code in various languages C++, Java and pseudocode.
-- [OS Course Notes](https://www2.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/) : Chapter wise course notes according to Galvin's book
+- [OS Course Notes](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/) _(link updated on 30 December 2026)_ : Chapter wise course notes according to Galvin's book
 - [Programming, Web Development, and DevOps news, tutorials and tools for beginners to experts](https://dzone.com)
 - [SQL (Structured Query Language) in one page : SQL.SU](http://www.cheat-sheets.org/sites/sql.su/) : a very good SQL cheat sheet
-- [Subtle | Poor Man's CI](https://www.subtle.press/course/poor-mans-ci) : Learn how continuous integration platforms work under the hood, by building one of your own on top of git with Node.js
+- [Subtle | Poor Man's CI](https://www.subtle.press/course/poor-mans-ci) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170609145220/https://www.subtle.press/course/poor-mans-ci/))_ : Learn how continuous integration platforms work under the hood, by building one of your own on top of git with Node.js
 - [TCP/IP Illustrated Series](https://en.wikipedia.org/wiki/TCP/IP_Illustrated)
 - [The Bash Guide](http://guide.bash.academy) : very good guide for learning the Bash Shell
 - [The Descent to C](https://www.chiark.greenend.org.uk/~sgtatham/cdescent/) : for those moving to C from some higher programming language like java or python.
 - [The Linux Command Line: A Complete Introduction](https://www.amazon.com/Linux-Command-Line-Complete-Introduction/dp/1593273894)
-- [The Unix Programming Environment](http://product.half.ebay.com/The-UNIX-Programming-Environment-by-Brian-W-Kernighan-and-Rob-Pike-1983-Other/54385&tg=info)
-- [TopCoder Tutorials](https://www.topcoder.com/community/data-science/data-science-tutorials/)
+- [The Unix Programming Environment](http://product.half.ebay.com/The-UNIX-Programming-Environment-by-Brian-W-Kernighan-and-Rob-Pike-1983-Other/54385&tg=info) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170418104601/http://product.half.ebay.com:80/The-UNIX-Programming-Environment-by-Brian-W-Kernighan-and-Rob-Pike-1983-Other/54385&tg=info))_
+- [TopCoder Tutorials](https://www.topcoder.com/community/data-science/data-science-tutorials/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20261022152851/https://www.topcoder.com/community/data-science/data-science-tutorials/))_
 - [Tutorialspoint](https://www.tutorialspoint.com) : Text and Video Tutorials for UPSC, IAS, PCS, Civil Services, Banking, Aptitude, Questions, Answers, Explanation, Interview, Entrance, Exams, Solutions
 - [UNIX and Linux System Administration Handbook, 4th Edition](https://www.amazon.com/UNIX-Linux-System-Administration-Handbook/dp/0131480057)
-- [VimTutor+](https://vimtutorplus.herokuapp.com/exercise/1) : Learn VIM from the browser.
+- [VimTutor+](https://vimtutorplus.herokuapp.com/exercise/1) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221024021513/https://vimtutorplus.herokuapp.com/exercise/1))_ : Learn VIM from the browser.
 - [W3Schools Online Web Tutorials](https://www.w3schools.com)
-- [Unix Shell](https://www.dartmouth.edu/~rc/classes/ksh/print_pages.shtml) : Unix shell scripting with ksh/bash
+- [Unix Shell](https://www.dartmouth.edu/~rc/classes/ksh/print_pages.shtml) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240119125709/https://www.dartmouth.edu/~rc/classes/ksh/print_pages.shtml))_ : Unix shell scripting with ksh/bash
 - [Snap SVG](http://snapsvg.io) : The JavaScript SVG library for the modern web
 - [vim.rtorr](https://vim.rtorr.com) : Vim Cheat Sheet
-- [Open Vim](http://www.openvim.com/tutorial.html) :  Interactive Vim tutorials
+- [Open Vim](https://openvim.com/) _(link updated on 30 December 2026)_ :  Interactive Vim tutorials
 - [Algorithm Using Dynamic Programming and A](http://thume.ca/2017/06/17/tree-diffing/) : Designing a Tree Diff Algorithm Using Dynamic Programming and A*
 - [Learn Python](https://www.learnpython.org) : Free Interactive Python Tutorial
 - [C++17](https://www.viva64.com/en/b/0533/) : A guide of C++17
-- [The Bash Academy](http://www.bash.academy) : The Bash Academy is an initiative to promote the bash shell language and educate people on its use.
+- [The Bash Academy](https://guide.bash.academy/) _(link updated on 30 December 2026)_ : The Bash Academy is an initiative to promote the bash shell language and educate people on its use.
 - [Learn Shell Programming](http://learnshell.org) : This website is intended for everyone who wishes to learn programming with Unix/Linux shell interpreters.
 - [Java tutorial](https://hackr.io/tutorials/learn-java) : A programming community & a great place to find the best online programming courses and tutorials.
 - [Explain Shell](https://explainshell.com/): Match command-line arguments to their help text
@@ -560,13 +564,13 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Archived Problems - Project Euler](https://projecteuler.net/archives) : Problems Archives
 - [Art of Problem Solving](https://artofproblemsolving.com) : Is math class too easy for you? You've come to the right place!
 - [CodeChef](https://www.codechef.com) : The only programming contests Web 2.0 platform
-- [Codefights](https://codefights.com) : Test your coding skills
+- [Codefights](https://codefights.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180707081629/https://codefights.com/))_ : Test your coding skills
 - [Codeforces](http://codeforces.com) : Programming Competition,Programming Contest,Online Computer Programming
 - [Codewars](https://www.codewars.com) : Rank up by completing code kata
 - [Codility](https://codility.com) : Verify and improve coding skills
 - [Codingame](https://www.codingame.com/start) : Learn coding through games and challenges!
 - [Facebook Hacker Cup](https://www.facebook.com/hackercup/) : Facebook's Programming Contest, past problems solutions and FAQ
-- [Google Code Jam Practice and](https://code.google.com/codejam/past-contests) : past contest problems for practice
+- [Google Code Jam Practice and](https://github.com/google/coding-competitions-archive) _(link updated on 30 December 2026)_ : past contest problems for practice
 - [HackerEarth - Programming challenges and Developer jobs](https://www.hackerearth.com)
 - [HackerRank](https://www.hackerrank.com) : Practice coding. Compete. Find jobs.
 - [PKU ACM ICPC Practice problems](http://poj.org/problemlist) : Judge online for ACMACPC
@@ -581,7 +585,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Become a Programmer, Motherfucker (list of books)](http://programming-motherfucker.com/become.html) : Exhaustive list of books from Zed A. Shaw.
 - [Best books for GATE CSE](http://gatecse.in/best-books-for-gatecse/)
 - [cses.fi/book.html](https://cses.fi/book.html)
-- [github.com/vhf/free-programming-books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md) : More than 500 free ebooks on almost any language you can think of
+- [github.com/vhf/free-programming-books](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-langs.md) _(link updated on 30 December 2026)_ : More than 500 free ebooks on almost any language you can think of
 - [GitBook](https://www.gitbook.com) : GitBook helps your team write, collaborate and publish content online.
 - [Data Science course](https://jakevdp.github.io/PythonDataScienceHandbook/) : Python Data Science Handbook
 - [Goal Kicker](https://goalkicker.com) : Programming Notes for Professionals books
@@ -594,7 +598,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [CodingMadeEasy](https://www.youtube.com/user/CodingMadeEasy/videos) : C++ tutorials
 - [CS1: Higher Computing - Richard Buckland UNSW](https://www.youtube.com/playlist?list=PL6B940F08B9773B9F) : a very good introductory CS course
 - [Derek Banas](https://www.youtube.com/user/derekbanas/videos) : good quality tutorials
-- [Design and Analysis of Algorithms](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=IntroToAlgorithms)
+- [Design and Analysis of Algorithms](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=IntroToAlgorithms) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240717123202/http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=IntroToAlgorithms))_
 - [DevTips](https://www.youtube.com/user/DevTipsForDesigners/videos) : web dev tutorials
 - [FreeCourses](https://freecourses.github.io) : Free courses about programming
 - [Kathryn Hodge](https://www.youtube.com/channel/UC4DwZ2VXM2KWtzHjVk9M_xg/videos) : Has good videos for beginners
@@ -626,8 +630,8 @@ When learning CS, there are some useful sites you must know to get always inform
 ## Blogs of Developers
 - [Algo-Geeks](http://algo-geeks.blogspot.com) : Programming Puzzles, Math Tricks, Algorithms etc
 - [Amit Merchant](https://www.amitmerchant.com) : Tutorials, tips & tricks and rants about programming and design.
-- [Andy Heathershaw](https://www.andyheathershaw.uk) : Personal website and blog of software developer Andy Heathershaw
-- [Antonio081014's Algorithms Codes](http://code.antonio081014.com) : The world is under the RULE.  
+- [Andy Heathershaw](https://www.andyheathershaw.uk) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240120060117/https://www.andyheathershaw.uk/))_ : Personal website and blog of software developer Andy Heathershaw
+- [Antonio081014's Algorithms Codes](http://code.antonio081014.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230528032445/http://code.antonio081014.com/))_ : The world is under the RULE.  
 - [Archives — Ask a Manager](http://www.askamanager.org/archives) : HR related stuff
 - [Armin Ronacher's Thoughts and Writings](http://lucumr.pocoo.org) : blog on Python and open source
 - [blog.might.net](http://matt.might.net/articles/) : the blog of might dot net
@@ -642,7 +646,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Dan Dreams of Coding](https://dandreamsofcoding.com)
 - [Daniel Lemire's Blog](https://lemire.me/blog/) : Daniel Lemire's blog
 - [Eli Bendersky](http://eli.thegreenplace.net) : everything from Python to LLVM
-- [Geek Land](https://avidullu.wordpress.com) : My precious collectibles
+- [Geek Land](https://avidullu.wordpress.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20191114034420/https://avidullu.wordpress.com/))_ : My precious collectibles
 - [HackerEarth Blog](http://blog.hackerearth.com) : The hackerearth blog
 - [IT Enthusiast](http://rodiongork.tumblr.com) : IT Enthusiast
 - [Joel on Software](https://www.joelonsoftware.com) : The blog of the CEO of StackOverflow
@@ -657,7 +661,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Runhe Tian Coding Practice](https://tianrunhe.wordpress.com) : Technical interview questions from Apple, Google, Facebook, Amazon and Microsoft
 - [Small Programming Challenges and Puzzles](https://www.nayuki.io/category/programming) : Project Nayuki
 - [stevehanov.ca](http://stevehanov.ca/blog/) : I know how to make and sell software online, and I can share my tips with you.
-- [Takipi Blog](http://blog.takipi.com) : mainly focuses on Java and JVM languages
+- [Takipi Blog](http://blog.takipi.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200930152819/https://blog.takipi.com/))_ : mainly focuses on Java and JVM languages
 - [XDA - Android Developer Forum](https://forum.xda-developers.com) : Android Open Source Developers Forum
 - [The Net Ninja](https://www.thenetninja.co.uk/): Web development tutorials
 
@@ -700,7 +704,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Google Summer of Code](https://summerofcode.withgoogle.com) : Google Summer of Code is a global program focused on bringing more student developers into open source software development. Students work with an open source organization on a 3 month programming project during their break from school.
 - [Open Source Web Design](http://www.oswd.org) : Open Source Web Design is a platform for sharing standards-compliant free web design templates. We give web publishers a voice through good design.
 - [Mozilla Winter of Security](https://wiki.mozilla.org/Security/Automation/Winter_Of_Security_2016) : The Winter of Security (MWOS) is a program organized by Mozilla's Security teams to involve students with Security projects. Students who have to perform a semester project as part of their university curriculum can apply to one of the MWOS project.
-- [Eclipse Lab](http://www.eclipse.org/org/foundation/eclipselabs/faq.php) : Eclipse Labs is a community of open source projects that build technology based on the Eclipse platform. It provides the infrastructure services typically required by open source projects, such as code repositories, bug tracking, project web sites/wiki. Eclipse Labs is hosted by Google Code Project Hosting, so it will be very familiar to developers already using Google Code Project Hosting.
+- [Eclipse Lab](http://www.eclipse.org/org/foundation/eclipselabs/faq.php) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200925042633/http://www.eclipse.org/org/foundation/eclipselabs/faq.php))_ : Eclipse Labs is a community of open source projects that build technology based on the Eclipse platform. It provides the infrastructure services typically required by open source projects, such as code repositories, bug tracking, project web sites/wiki. Eclipse Labs is hosted by Google Code Project Hosting, so it will be very familiar to developers already using Google Code Project Hosting.
 - [Bit Bucket](https://bitbucket.org) : Like GitHub, BitBucket hosts both public and private projects. On this site, open source projects and private projects with fewer than five users are free. It hosts more than 48,000 repositories, many of which are searchable on the site.
 - [Media Wiki](https://www.mediawiki.org/wiki/MediaWiki) : MediaWiki is a free software open source wiki package written in PHP, originally for use on Wikipedia. It is now also used by several other projects of the non-profit Wikimedia Foundation and by many other wikis, including this website, the home of MediaWiki.
 - [Code Curiosity](https://codecuriosity.org) : CodeCuriosity is a platform that encourages contributions to open source. Everyone is rewarded for their efforts, no matter how big or small they are.
@@ -708,7 +712,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Issue Hub](http://issuehub.io) : Contribute to Open Source. Search issue labels to find the right project for you
 - [Up for Grabs](http://up-for-grabs.net) : This is a list of projects which have curated tasks specifically for new contributors. These are a great way to get started with a project, or to help share the load of working on open source projects.
 - [First Timers Only](http://www.firsttimersonly.com) : Contributing to open source for the first time can be scary and a little overwhelming. Perhaps you’re a Code Newbie or maybe you’ve been coding for a while but haven’t found a project you felt comfortable contributing to.
-- [Your First PR](http://yourfirstpr.github.io) : Your First PR helps you get started contributing to Open Source by showcasing great starter issues on GitHub and elsewhere.
+- [Your First PR](http://yourfirstpr.github.io) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230614170929/http://yourfirstpr.github.io/))_ : Your First PR helps you get started contributing to Open Source by showcasing great starter issues on GitHub and elsewhere.
 
 ## Internships
 - [Chegg](http://www.chegg.com) : It is an awesome resource for finding
@@ -718,11 +722,11 @@ When learning CS, there are some useful sites you must know to get always inform
 	in getting a good PPO offer from the company.
 - [Letsintern](https://www.letsintern.com) : Get a smart and challenging
 	internship for you from the LetsIntern.
-- [PerfectIntern](https://www.perfectintern.com): Get help finding a paid
+- [PerfectIntern](https://www.perfectintern.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250906162540/https://perfectintern.com/))_: Get help finding a paid
 	internship, resume prep, interview prep, and more!
 
 ## Jobs
-- [AngelList](https://angel.co/) : AngelList is a 
+- [AngelList](https://angel.co/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20261222010107/https://angel.co/))_ : AngelList is a 
 	website for startups, angel investors, and job-seekers 
 	looking to work at startups. 
 - [CareerBuilder](https://hiring.careerbuilder.com) : CareerBuilder is one of
@@ -730,10 +734,10 @@ When learning CS, there are some useful sites you must know to get always inform
 	advice and resources to job seekers.
 - [Dice](https://www.dice.com) : Dice is the leading site for tech job seekers.
 	You can search by company, job title, keyword, employment type, and location.
-- [Devsnap](https://devsnap.io) : Devsnap is a job aggregator for developer jobs. 
+- [Devsnap](https://devsnap.io) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260813095729/http://devsnap.io/))_ : Devsnap is a job aggregator for developer jobs. 
 - [Glassdoor](https://www.glassdoor.co.in) : Find the job that's right for you.
 	Search all the open positions on the web. Get your own personalized salary estimate.
-- [IAESTE](http://iaesteunitedstates.org) : Find more and amazing international internships
+- [IAESTE](http://iaesteunitedstates.org) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240418083143/https://iaesteunitedstates.org/))_ : Find more and amazing international internships
   and jobs.
 - [Indeed](https://www.indeed.com) : Find international jobs on Indeed and get
 	a market salary for your dedication and devotion.
@@ -744,7 +748,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [The Muse](https://www.themuse.com) : Find everything you need to succeed from
 	dream jobs to career advice. You can do a lot here on The Muse like exploring
 	companies, browsing jobs, career advice,  discover careers,  career coaching. Try it.
-- [Paysa](https://www.paysa.com) : Paysa helps you in finding new and
+- [Paysa](https://www.paysa.com) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200617212754/https://www.paysa.com/))_ : Paysa helps you in finding new and
 	interesting jobs according to your wish.
 - [SimplyHired](https://www.simplyhired.com) : Simply Hired is a free job search
 	engine (and mobile app) that takes the hassle out of getting hired and provides

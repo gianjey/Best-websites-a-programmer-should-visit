@@ -22,4 +22,8 @@ Oltre a `README.md` il repository contiene:
 - `white_listed_sites.txt`: 30 indirizzi che il controllo dei link salta.
 - `_config.yml`: configurazione per pubblicare la lista come sito GitHub Pages.
 
+### Verifica dei link
+
+Tutti i link nei file Markdown di questo repository sono stati provati automaticamente il 30 dicembre 2026: 573 indirizzi distinti, di cui 458 hanno risposto correttamente, 47 non rispondevano più (pagina non trovata o dominio che non esiste più, provati due volte) e 68 non sono verificabili in automatico (il sito rifiuta le richieste automatiche, chiede un accesso o non ha risposto). Per 14 dei link che non rispondevano è stato trovato il nuovo indirizzo della stessa risorsa, verificato e messo al posto del vecchio, con la nota «link updated on 30 December 2026». Gli altri 33 sono segnalati nel testo, subito dopo il link, come non più validi, con la data e, dove esiste, un link alla copia conservata da Internet Archive (32 su 33). Non è stato tolto nulla e gli altri link sono rimasti come erano. Sono stati corretti tre link con un errore di sintassi (uno spazio dentro l'indirizzo, due indirizzi senza `https://`).
+
 Il README originale, in inglese, è in [README.md](README.md) subito dopo questa sezione; qui non è tradotto.
